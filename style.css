@@ -1,0 +1,51 @@
+body{
+	background-color:#BBBBBB;
+}
+h1,h2,h3{
+	font-family:Arial;
+}
+
+table{
+border-collapse:collapse;
+
+	width:75%;
+}
+
+th, td{
+	border:2px solid black;
+	padding:8px;
+}
+
+.align{
+	text-align:center;
+}
+
+th{
+	background-color:#CCCCCC;
+}
+
+td{
+	background-color:#888888;
+}
+
+.day{
+	background-color:#CCCCCC;
+	text-align:center;
+}
+
+p{
+	font-style:italic;
+	font-size:18px;
+}
+
+nav{
+    font-size:19px;	
+}
+
+.indexbody{
+	background-color:lightblue;
+}
+
+.actbody{
+	background-color:pink;
+}
